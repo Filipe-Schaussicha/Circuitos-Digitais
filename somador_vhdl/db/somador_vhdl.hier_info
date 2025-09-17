@@ -1,0 +1,21 @@
+|somador_vhdl
+cin => out2~1.IN0
+cin => out2~0.IN0
+cin => out1~0.IN0
+a0in => out2~3.IN1
+a0in => out2~0.IN1
+a0in => out1~1.IN1
+a1in => cout~3.IN0
+a1in => cout~0.IN1
+a1in => out2~5.IN1
+b0in => out2~3.IN0
+b0in => out2~1.IN1
+b0in => out1~0.IN1
+b1in => cout~3.IN1
+b1in => cout~1.IN1
+b1in => out2~6.IN1
+out1 <= out1~1.DB_MAX_OUTPUT_PORT_TYPE
+out2 <= out2~6.DB_MAX_OUTPUT_PORT_TYPE
+cout <= cout~4.DB_MAX_OUTPUT_PORT_TYPE
+
+
