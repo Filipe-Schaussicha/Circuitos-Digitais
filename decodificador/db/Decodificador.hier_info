@@ -1,0 +1,13 @@
+|Decodificador
+S_0 <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+A_1 => inst.IN0
+A_1 => inst5.IN0
+A_1 => inst6.IN0
+A_0 => inst2.IN0
+A_0 => inst4.IN0
+A_0 => inst6.IN1
+S_1 <= inst4.DB_MAX_OUTPUT_PORT_TYPE
+S_2 <= inst5.DB_MAX_OUTPUT_PORT_TYPE
+S_3 <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+
+
